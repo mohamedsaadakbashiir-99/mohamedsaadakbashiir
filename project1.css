@@ -1,0 +1,229 @@
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: -95px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+.title {
+  margin-right: 900px;
+  position: relative;
+  bottom: 19px;
+  left: 10%;
+}
+.button {
+  margin-left: 930px;
+  background-color: black;
+  font-size: larger;
+  color: white;
+  border-radius: 8px;
+  position: relative;
+  bottom: 70px;
+  white-space: nowrap;
+}
+.option {
+  border: none;
+  background: transparent;
+  font-weight: bold;
+}
+.page {
+  border: none;
+  background: transparent;
+  font-weight: bold;
+}
+.font {
+  color: #b4e50d;
+}
+.back {
+  text-align: center;
+  padding: 50px;
+  margin: 20px 55px;
+  background-color: #b4e50d;
+  border-radius: 6px;
+}
+.Home {
+  color: white;
+}
+article {
+  text-align: center;
+   padding-top: 20px;
+}
+.Business {
+  background-color: #b4e50d;
+}
+.OurServices {
+  color: #b4e50d;
+
+}
+.Services {
+  text-align: center;
+}
+.aligment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+  padding: 10px 5.5%;
+}
+
+.aligment-grid-box1 {
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+  text-shadow: black;
+}
+.aligment-grid-box2 {
+  background-color: #b4e50d;
+  color: black;
+  border-radius: 8px;
+}
+.aligment-grid-box3 {
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+   text-shadow: black;
+}
+.aligment-grid-box4 {
+  background-color: whitesmoke;
+  color: black;
+  border-radius: 8px;
+}
+.aligment-grid-box5 {
+  background-color: whitesmoke;
+  color: black;
+  border-radius: 8px;
+}
+.aligment-grid-box6 {
+  background-color: whitesmoke;
+  color: black;
+  border-radius: 8px;
+}
+.plan{
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding-top: 20px;
+}
+#plan{
+  color: #b4e50d;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.aligment-grid-box7{
+background-color:  black;
+  color:white;
+  border-radius: 8px;
+text-align: center;
+height: 350px;
+}
+.aligment-grid-box8{
+background-color: whitesmoke;
+  color:black;
+  border-radius: 8px;
+text-align: center;
+height: 350px;
+}
+.aligment-grid-box9{
+background-color: whitesmoke;
+  color:black;
+  border-radius: 8px;
+text-align: center;
+height: auto;
+height: 350px;
+}
+.plan-1{
+  color: #b4e50d;
+}
+.Choose{
+  margin-top: 10px;
+  text-align: center;
+background-color:#b4e50d ;
+border-radius: 8px;
+
+
+}
+.Choose:hover{
+  color: transparent;
+}
+.tick{
+  text-align: left;
+  
+}
+i{
+    /* font-size: 30px; */
+    color: black;
+    background: #B4E50D;
+    border-radius: 50%;
+    padding:15px;
+
+}
+
+.footer {
+  padding: 20px;
+  gap: 15px;
+  display: flex;
+  justify-content: space-around;
+  background-color: #000000;
+  color: white;
+  margin-top: 100px;
+  width: 100%;
+}
+.heading {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-top: -50px;
+  position: relative;
+  right: 28px;
+  bottom: 18px;
+}
+.footer-1 li {
+  list-style: none;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+.footer-2 li {
+  list-style: none;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+.footer-3 li {
+  list-style: none;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.h-3 {
+  margin-left: 180px;
+  position: relative;
+  bottom: 40px;
+  right: 30px;
+}
+.h-33 {
+  margin-bottom: 40px;
+  margin-left: 36px;
+}
+copy{
+  text-align: center;
+}
+.com{
+  text-align: center;
+}
+.tiqik{
+  color: #b4e50d;
+}
+.icon-1{
+   color: hsl(74, 89%, 47%);
+   font-size: 10px;
+}
+.copy{
+  background-color: #000000;
+  text-align: center;
+  color: white;
+}

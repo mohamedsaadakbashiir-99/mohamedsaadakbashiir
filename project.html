@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="http-equiv-conpatible" content="IE=edge=" />
+    <title>MOHAMED SAADACK</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <style>
+      body {
+        font-family: "Times New Roman", Times, serif;
+        background-color: antiquewhite;
+        color: black;
+        line-height: 1.6rem;
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        background-color: black;
+        color: white;
+        padding: 20px;
+        height: 40px;
+        align-items: center;
+        display: flex;
+        justify-content: space-around;
+        width: 96.8%;
+      }
+
+      .title {
+        font-size: medium;
+        align-items: center;
+      }
+      .menu {
+        list-style: none;
+        display: flex;
+        gap: 40px;
+        align-items: center;
+      }
+      .menu li a {
+        color: white;
+        text-decoration: none;
+        padding: 0;
+        border: 2px solid transparent;
+      }
+      .menu li a:hover {
+        border-color: #1d00fc;
+        border-radius: 4px;
+      }
+      article {
+        flex-wrap: wrap;
+        padding-top: 1px;
+        width: 100%;
+        height: 200px;
+        text-align: center;
+        background-color: rgb(111, 129, 129);
+        font-size: larger;
+      }
+      .article {
+         padding-top: 15px;
+         font-size: larger;
+        margin-top: 40px;
+        color: black;
+      }
+      .homec {
+        background-color: #1d00fc;
+        color: white;
+        border: none;
+        cursor: pointer;
+        padding: 10px 20px;
+        border-radius: 5px;
+      }
+      a {
+        text-decoration: none;
+        color: white;
+      }
+      .footerbutton {
+        background-color: #137000;
+        color: white;
+        border: none;
+        cursor: pointer;
+        padding: 10px 20px;
+        border-radius: 5px;
+        height: 40px;
+        width: 300px;
+      }
+      .services {
+        text-align: center;
+        padding: 0 12%;
+        margin: 70px auto;
+      }
+      .team {
+        text-align: center;
+        padding: 0 12%;
+        margin: 70px auto;
+      }
+      .aligment-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px; /* booska u dhexeeya box-yada */
+      }
+
+      .aligment-grid-box {
+        width: 250px;
+        height: 90px;
+        background-color: rgb(255, 245, 245);
+        padding: 20px;
+        text-align: center;
+        border: 1px solid #ccc;
+        padding: 40px;
+        border-radius: 8px;
+        margin: 20px auto;
+        font-size: 1.2rem;
+        color: #000;
+      }
+      footer {
+        text-align: center;
+      }
+
+      .copy {
+        text-align: center;
+        background-color: #000;
+        padding: 15px;
+        margin: auto;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1 class="title">MOHAZA</h1>
+      <nav>
+        <ul class="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#team"> Team</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <article>
+      <h1 class="article">we build last model websites</h1>
+      <p>
+        your ideas, our execution. Creative digital solutions to grow your
+        brands
+      </p>
+      <button class="homec"><a href="#Let's Talk">Let's Talk</a></button>
+    </article>
+    <section class="services aligment-grid-section">
+      <h1>Our Services</h1>
+
+      <div class="aligment-grid">
+        <div class="aligment-grid-box">
+          <h3>web design</h3>
+          <p>Responsive and beutiful design for all devices</p>
+        </div>
+        <div class="aligment-grid-box">
+          <h3>development</h3>
+          <p>Clean and effient code to power your business</p>
+        </div>
+        <div class="aligment-grid-box">
+          <h3>Branding</h3>
+          <p>logos, visual identity, and social media kits</p>
+        </div>
+      </div>
+    </section>
+    <section class="team">
+      <h1>Team Meeting</h1>
+      <div class="aligment-grid">
+        <div class="aligment-grid-box">
+          <h3>Abdullahi</h3>
+          <p>UL/UX Designer</p>
+        </div>
+        <div class="aligment-grid-box">
+          <h3>farxiyo</h3>
+          <p>Content Strategist</p>
+        </div>
+        <div class="aligment-grid-box">
+          <h3>Saado</h3>
+          <p>Fontend developer</p>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <h1>contact us</h1>
+      <form>
+        Name:
+        <input
+          type="text"
+          placeholder="Enter your name"
+          required
+        /><br /><br /><br />E-mail:
+        <input
+          type="email"
+          placeholder="Enter your email"
+          required
+        /><br /><br /><br />Data:
+        <input
+          type="date"
+          placeholder="Enter your date"
+          required
+        /><br /><br /><br />Phone:
+        <input
+          type="number"
+          placeholder="Enter your phone"
+          required
+        /><br /><br /><br />
+        <textarea placeholder="Your Message" required column="20"></textarea
+        ><br /><br /><br />
+        <button class="footerbutton" type="submit">send message</button><br />
+      </form>
+    </footer>
+    <br />
+    <section class="copy">&copy; 2025, Mohaza. all right-reserved</section>
+  </body>
+</html>
